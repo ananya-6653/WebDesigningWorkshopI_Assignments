@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 4 - Semantic and Non-Semantic Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    header, nav, main, section, article, aside, footer, .box { padding: 12px; margin: 8px 0; border: 1px solid #777; }
+    header, footer { background: #e8e8e8; }
+    nav { background: #dceeff; }
+  </style>
+</head>
+<body>
+  <header><h1>My Website</h1></header>
+  <nav aria-label="Main navigation"><a href="#home">Home</a> | <a href="#about">About</a> | <a href="#contact">Contact</a></nav>
+  <main id="home">
+    <section id="about">
+      <h2>About Us</h2>
+      <article><h3>Our Story</h3><p>This content is inside semantic section and article elements.</p></article>
+    </section>
+    <aside><p>This is complementary information inside an aside element.</p></aside>
+  </main>
+  <div class="box"><strong>Non-semantic layout:</strong> This content is placed inside a div element.</div>
+  <footer id="contact"><p>&copy; 2026 My Website</p></footer>
+</body>
+</html>
